@@ -459,7 +459,19 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')tg(false)});
 window.addEventListener('resize',function(){if(innerWidth>900)tg(false)});
 document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();
 var d=new FormData(e.target);
-var t="Halo Cipta Kreasi Multiguna, saya "+d.get('n')+". Saya ingin memesan "+d.get('q')+" pcs "+d.get('p')+"."+(d.get('c')?" Catatan: "+d.get('c'):"");
+var nama=(d.get('n')||'').toString().trim();
+var jumlah=(d.get('q')||'').toString().trim();
+var produk=(d.get('p')||'').toString().trim();
+var catatan=(d.get('c')||'').toString().trim();
+var t="*PESANAN PRODUK*\\n*Cipta Kreasi Multiguna*\\n\\n"+
+"Assalamu’alaikum warahmatullahi wabarakatuh\\n\\n"+
+"Halo, saya *"+nama+"*. Saya ingin melakukan pemesanan dengan rincian berikut:\\n\\n"+
+"📦 *DETAIL PESANAN*\\n"+
+"• Produk: "+produk+"\\n"+
+"• Jumlah: "+jumlah+" pcs\\n\\n"+
+(catatan?"📍 *ALAMAT / CATATAN PENGIRIMAN*\\n"+catatan+"\\n\\n":"")+
+"Mohon konfirmasi ketersediaan produk, harga, dan total biaya pesanan.\\n\\n"+
+"Terima kasih 🙏";
 window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(t),"_blank");});
 </script>
 </body>
