@@ -463,15 +463,18 @@ var nama=(d.get('n')||'').toString().trim();
 var jumlah=(d.get('q')||'').toString().trim();
 var produk=(d.get('p')||'').toString().trim();
 var catatan=(d.get('c')||'').toString().trim();
-var t="*PESANAN PRODUK*\\n*Cipta Kreasi Multiguna*\\n\\n"+
+var t="*PESANAN PRODUK*\\n*CIPTA KREASI MULTIGUNA*\\n\\n"+
 "Assalamu’alaikum warahmatullahi wabarakatuh\\n\\n"+
-"Halo, saya *"+nama+"*. Saya ingin melakukan pemesanan dengan rincian berikut:\\n\\n"+
-"📦 *DETAIL PESANAN*\\n"+
-"• Produk: "+produk+"\\n"+
-"• Jumlah: "+jumlah+" pcs\\n\\n"+
-(catatan?"📍 *ALAMAT / CATATAN PENGIRIMAN*\\n"+catatan+"\\n\\n":"")+
-"Mohon konfirmasi ketersediaan produk, harga, dan total biaya pesanan.\\n\\n"+
-"Terima kasih 🙏";
+"Yth. Cipta Kreasi Multiguna,\\n\\n"+
+"Perkenalkan, saya *"+nama+"*. Saya ingin melakukan pemesanan dengan rincian berikut:\\n\\n"+
+"*DATA PEMESAN*\\n"+
+"Nama: "+nama+"\\n\\n"+
+"*RINCIAN PESANAN*\\n"+
+"Produk: "+produk+"\\n"+
+"Jumlah: "+jumlah+" pcs\\n\\n"+
+(catatan?"*ALAMAT / CATATAN PENGIRIMAN*\\n"+catatan+"\\n\\n":"")+
+"Mohon konfirmasi ketersediaan produk, harga satuan, dan total pembayaran.\\n\\n"+
+"Terima kasih.";
 window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(t),"_blank");});
 </script>
 </body>
